@@ -1,0 +1,45 @@
+*{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+.grid-container {
+display: grid;
+grid-template-columns: repeat(12, 1fr);
+grid-template-rows: repeat(11, 28px);
+gap: 8px;
+width: 95%;
+max-width: 900px;
+margin: 20px auto;
+}
+.box {
+display: flex;
+align-items: center;
+justify-content: center;
+background-color: #ffd000;
+font-family: serif;
+font-size: 13px;
+color: #ffffff;
+}
+.b1 { grid-column: span 1; }
+.b2 { grid-column: span 11; }
+.b3 { grid-column: span 2; }
+.b4 { grid-column: span 10; }
+.b5 { grid-column: span 3; }
+.b6 { grid-column: span 9; }
+.b7 { grid-column: span 4; }
+.b8 { grid-column: span 8; }
+.b9 { grid-column: span 5; }
+.b10 { grid-column: span 7; }
+.b11 { grid-column: span 6; }
+.b12 { grid-column: span 6; }
+.b13 { grid-column: span 7; }
+.b14 { grid-column: span 5; }
+.b15 { grid-column: span 8; }
+.b16 { grid-column: span 4; }
+.b17 { grid-column: span 9; }
+.b18 { grid-column: span 3; }
+.b19 { grid-column: span 10; }
+.b20 { grid-column: span 2; }
+.b21 { grid-column: span 11; }
+.b22 { grid-column: span 1; }

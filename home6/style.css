@@ -1,0 +1,30 @@
+*{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+.grid-container {
+display: grid;
+grid-template-columns: repeat(6, 1fr);
+grid-template-rows: repeat(12, 32px);
+grid-auto-flow: column;
+gap: 8px;
+width: 95%;
+max-width: 900px;
+margin: 20px auto;
+}
+.box {
+display: flex;
+align-items: flex-start;
+justify-content: center;
+padding-top: 8px;
+background-color: #ffd000;
+font-family: serif;
+font-size: 12px;
+color: #ffffff;
+}
+.b1 { grid-row: span 12; }
+.b2, .b3 { grid-row: span 6; }
+.b4, .b5, .b6 { grid-row: span 4; }
+.b7, .b8, .b9, .b10 { grid-row: span 3; }
+.b11, .b12, .b13, .b14, .b15, .b16 { grid-row: span 2; }
